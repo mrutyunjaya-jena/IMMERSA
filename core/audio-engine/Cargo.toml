@@ -1,0 +1,27 @@
+[package]
+name = "immersa_engine"
+version = "0.1.0"
+edition = "2021"
+authors = ["IMMERSA Team"]
+description = "High-performance real-time audio DSP, 8D spatializer, AI stem mixer, and media player engine."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+cpal = "0.15"
+symphonia = { version = "0.5", features = ["all"] }
+crossbeam-channel = "0.5"
+rustfft = "6.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+hound = "3.5"
+libc = "0.2"
+
+[dev-dependencies]
+approx = "0.5"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

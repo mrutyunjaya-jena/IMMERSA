@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#141724"/>
+      <stop offset="60%" stop-color="#0A0B10"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </radialGradient>
+
+    <!-- Neon Cyan to Purple Gradient -->
+    <linearGradient id="neonCyanPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F2FE"/>
+      <stop offset="50%" stop-color="#4FACFE"/>
+      <stop offset="100%" stop-color="#9D4EDD"/>
+    </linearGradient>
+
+    <!-- Magenta to Gold Gradient -->
+    <linearGradient id="neonRoseGold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#FFB703"/>
+    </linearGradient>
+
+    <!-- Emerald Glow Gradient -->
+    <linearGradient id="neonEmeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+
+    <!-- Core Glow Filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur1"/>
+      <feGaussianBlur stdDeviation="24" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Rounded Squircle App Icon Frame -->
+  <rect width="512" height="512" rx="115" fill="url(#bgGrad)"/>
+  
+  <!-- Outer Subtle Neon Border -->
+  <rect x="6" y="6" width="500" height="500" rx="110" fill="none" stroke="url(#neonCyanPurple)" stroke-width="3" stroke-opacity="0.35"/>
+
+  <!-- 3D Holographic Spatial Orbital Rings -->
+  <!-- Ring 1 (Tilted Ellipse 1) -->
+  <ellipse cx="256" cy="256" rx="200" ry="75" fill="none" stroke="url(#neonCyanPurple)" stroke-width="2.5" stroke-dasharray="8 6" stroke-opacity="0.4" transform="rotate(-30 256 256)"/>
+  
+  <!-- Ring 2 (Tilted Ellipse 2) -->
+  <ellipse cx="256" cy="256" rx="200" ry="75" fill="none" stroke="url(#neonRoseGold)" stroke-width="2.5" stroke-dasharray="12 8" stroke-opacity="0.4" transform="rotate(40 256 256)"/>
+
+  <!-- 8D Orbit Audio Beacons on Orbit Path -->
+  <circle cx="95" cy="165" r="8" fill="#00F2FE" filter="url(#glow)"/>
+  <circle cx="410" cy="340" r="7" fill="#FF2A85" filter="url(#glow)"/>
+  <circle cx="390" cy="170" r="5.5" fill="#FFB703" filter="url(#glow)"/>
+
+  <!-- Concentric Acoustic Wave Radar Circles -->
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#9D4EDD" stroke-width="1.5" stroke-opacity="0.25"/>
+  <circle cx="256" cy="256" r="95" fill="none" stroke="#00F2FE" stroke-width="2" stroke-opacity="0.35"/>
+
+  <!-- Central Dynamic Soundwave Equalizer Matrix -->
+  <!-- Left Sound Bars -->
+  <rect x="156" y="226" width="10" height="60" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+  <rect x="176" y="196" width="10" height="120" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+  <rect x="196" y="166" width="10" height="180" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+  <rect x="216" y="136" width="10" height="240" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+
+  <!-- Center Master Beacon (The IMMERSA Core Pulse) -->
+  <rect x="246" y="106" width="20" height="300" rx="10" fill="url(#neonEmeraldGrad)" filter="url(#glow)"/>
+
+  <!-- Right Sound Bars -->
+  <rect x="286" y="136" width="10" height="240" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+  <rect x="306" y="166" width="10" height="180" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+  <rect x="326" y="196" width="10" height="120" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+  <rect x="346" y="226" width="10" height="60" rx="5" fill="url(#neonCyanPurple)" filter="url(#softGlow)"/>
+
+  <!-- Central Energy Core Nodes -->
+  <circle cx="256" cy="256" r="22" fill="#FFFFFF" filter="url(#glow)"/>
+  <circle cx="256" cy="256" r="12" fill="#00F2FE"/>
+
+  <!-- Sound Node Particles -->
+  <circle cx="256" cy="116" r="4" fill="#00F5A0" filter="url(#glow)"/>
+  <circle cx="256" cy="396" r="4" fill="#00F5A0" filter="url(#glow)"/>
+  <circle cx="221" cy="146" r="3.5" fill="#4FACFE"/>
+  <circle cx="291" cy="146" r="3.5" fill="#4FACFE"/>
+</svg>

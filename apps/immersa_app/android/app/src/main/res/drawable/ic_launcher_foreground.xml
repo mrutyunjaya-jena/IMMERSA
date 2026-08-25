@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Orbital Rings -->
+    <path
+        android:strokeColor="#9D4EDD"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.6"
+        android:pathData="M24,40 C36,28 72,28 84,40 C96,52 96,68 84,80 C72,92 36,92 24,80 C12,68 12,52 24,40 Z"/>
+
+    <!-- 8D Orbit Sound Beacons -->
+    <path
+        android:fillColor="#00F2FE"
+        android:pathData="M26,38m-3,0a3,3 0 1,1 6,0a3,3 0 1,1 -6,0"/>
+    <path
+        android:fillColor="#FF2A85"
+        android:pathData="M82,78m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0"/>
+
+    <!-- Left Sound Equalizer Bars -->
+    <path
+        android:fillColor="#00F2FE"
+        android:pathData="M34,48 L37,48 A1.5,1.5 0 0 1 38.5,49.5 L38.5,58.5 A1.5,1.5 0 0 1 37,60 L34,60 A1.5,1.5 0 0 1 32.5,58.5 L32.5,49.5 A1.5,1.5 0 0 1 34,48 Z"/>
+    <path
+        android:fillColor="#00F2FE"
+        android:pathData="M40,40 L43,40 A1.5,1.5 0 0 1 44.5,41.5 L44.5,66.5 A1.5,1.5 0 0 1 43,68 L40,68 A1.5,1.5 0 0 1 38.5,66.5 L38.5,41.5 A1.5,1.5 0 0 1 40,40 Z"/>
+    <path
+        android:fillColor="#4FACFE"
+        android:pathData="M46,32 L49,32 A1.5,1.5 0 0 1 50.5,33.5 L50.5,74.5 A1.5,1.5 0 0 1 49,76 L46,76 A1.5,1.5 0 0 1 44.5,74.5 L44.5,33.5 A1.5,1.5 0 0 1 46,32 Z"/>
+
+    <!-- Center Master Beam (IMMERSA Core) -->
+    <path
+        android:fillColor="#00F5A0"
+        android:pathData="M52,24 L56,24 A2,2 0 0 1 58,26 L58,82 A2,2 0 0 1 56,84 L52,84 A2,2 0 0 1 50,82 L50,26 A2,2 0 0 1 52,24 Z"/>
+
+    <!-- Right Sound Equalizer Bars -->
+    <path
+        android:fillColor="#4FACFE"
+        android:pathData="M59,32 L62,32 A1.5,1.5 0 0 1 63.5,33.5 L63.5,74.5 A1.5,1.5 0 0 1 62,76 L59,76 A1.5,1.5 0 0 1 57.5,74.5 L57.5,33.5 A1.5,1.5 0 0 1 59,32 Z"/>
+    <path
+        android:fillColor="#9D4EDD"
+        android:pathData="M65,40 L68,40 A1.5,1.5 0 0 1 69.5,41.5 L69.5,66.5 A1.5,1.5 0 0 1 68,68 L65,68 A1.5,1.5 0 0 1 63.5,66.5 L63.5,41.5 A1.5,1.5 0 0 1 65,40 Z"/>
+    <path
+        android:fillColor="#9D4EDD"
+        android:pathData="M71,48 L74,48 A1.5,1.5 0 0 1 75.5,49.5 L75.5,58.5 A1.5,1.5 0 0 1 74,60 L71,60 A1.5,1.5 0 0 1 69.5,58.5 L69.5,49.5 A1.5,1.5 0 0 1 71,48 Z"/>
+
+    <!-- Central Glowing Core Node -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-5,0a5,5 0 1,1 10,0a5,5 0 1,1 -10,0"/>
+    <path
+        android:fillColor="#00F2FE"
+        android:pathData="M54,54m-2.5,0a2.5,2.5 0 1,1 5,0a2.5,2.5 0 1,1 -5,0"/>
+</vector>
