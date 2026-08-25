@@ -1,6 +1,6 @@
 [package]
 name = "immersa_engine"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 authors = ["IMMERSA Team"]
 description = "High-performance real-time audio DSP, 8D spatializer, AI stem mixer, and media player engine."
